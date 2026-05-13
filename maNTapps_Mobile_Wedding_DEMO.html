@@ -181,12 +181,12 @@ en:{tabOverview:"Overview",tabBudget:"Budget",tabSeserahan:"Dowry",tabGuests:"Gu
 
 /* ── STATE ── */
 const S={
-  couple:{p1:"Nadya",p2:"Tedi",date:"2025-09-20",venue:"The Hermitage Hotel, Jakarta",theme:"Ethereal Garden"},
+  couple:{p1:"Sarah",p2:"James",date:"2025-09-20",venue:"The Hermitage Hotel, Jakarta",theme:"Ethereal Garden"},
   income:200000000,
   transactions:[
     {id:10,name:"Sumbangan Keluarga Besar",cat:"Tabungan",type:"in",amount:75000000,status:"Selesai",date:"2025-05-10",notes:"Dari keluarga pihak pria"},
     {id:9,name:"Tabungan Bersama",cat:"Tabungan",type:"in",amount:50000000,status:"Selesai",date:"2025-04-28",notes:""},
-    {id:8,name:"Sumbangan Orang Tua Nadya",cat:"Tabungan",type:"in",amount:75000000,status:"Selesai",date:"2025-04-15",notes:""},
+    {id:8,name:"Sumbangan Orang Tua Sarah",cat:"Tabungan",type:"in",amount:75000000,status:"Selesai",date:"2025-04-15",notes:""},
     {id:7,name:"DP Gedung / Venue",cat:"Dekorasi",type:"out",amount:50000000,status:"Lunas",date:"2025-04-10",notes:"Bayar pelunasan H-30"},
     {id:6,name:"Undangan Digital & Cetak",cat:"Undangan",type:"out",amount:8500000,status:"Lunas",date:"2025-04-08",notes:"200 pcs cetak + digital"},
     {id:5,name:"Gaun Pengantin",cat:"Busana",type:"out",amount:18000000,status:"DP",date:"2025-04-01",notes:"Pelunasan H-14"},
@@ -961,7 +961,7 @@ function subMain(){
   const avatar=S.profilePhoto?`<img src="Foto_Profil.jpeg" style="width:100%;height:100%;object-fit:cover;border-radius:50%">`:`<i class="ti ti-heart-handshake" style="font-size:34px;color:var(--rose)"></i>`;
   return `<div class="back-header">
     <button class="back-btn" id="sub-back-main" title="Kembali" onclick="closeSub()"><i class="ti ti-arrow-left" style="font-size:16px"></i></button>
-    <span class="brand">Tedi &amp; Nadya</span>
+    <span class="brand">James &amp; Sarah</span>
     <div style="margin-left:auto;display:flex;gap:6px">
       <button class="hicon" onclick="showToast(L('noNotif'))"><i class="ti ti-bell"></i></button>
     </div>
